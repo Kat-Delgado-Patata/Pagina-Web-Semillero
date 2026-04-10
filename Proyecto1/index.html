@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto 1</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css" rel="stylesheet">
+</head>
+<script src="./js/main.js"></script>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <!-- Checkbox y Botón -->
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <!-- Logo -->
+      <a href="#" class="logo">
+        <img src="./img/Captura de pantalla 2026-04-06 174619.png" alt="Logo">
+      </a>
+      <!-- Menú -->
+      <ul class="menu-items">
+        <li><a href="#inf-inicio">Inicio</a></li>
+        <li><a href="#inf-semillero">Sobre el semillero</a></li>
+        <li><a href="#inf-repositorio">Repositorio</a></li>
+        <li><a href="#inf-contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="contenedor-info">
+    <section id="inf-inicio" class="seccion-ocultable">
+      <h1 class="animate__animated animate__fadeInDown">¿Quienes somos?</h1>
+      <div class="carrusel">
+        <button class="flecha izquierda" onclick="cambiarImagen(-1)">❮</button>
+        <div class="contenedor-img">
+          <div class="imagenes">
+            <img src="./img/banner1.webp">
+            <img src="./img/congreso1.jpg">
+            <img src="./img/gente1.jpg">
+          </div>
+        </div>
+        <button class="flecha derecha" onclick="cambiarImagen(1)">❯</button>
+      </div>
+      <div class="info-banner">
+        <h2>Semillero SIDSTE</h2>
+        <p>Innovar, investigar y transformar la tecnología desde la Amazonia</p>
+      </div>
+      <p>
+        El semillero SIDSTE es una iniciativa académica que busca fortalecer las competencias investigativas y
+        tecnológicas de los estudiantes de Ingeniería de Sistemas mediante la creación de soluciones innovadoras que
+        respondan a problemáticas del entorno regional y global.
+      </p>
+      <section id="equipos">
+        <h1>Equipos de Trabajo</h1>
+        <div class="contenedor-equipos">
+          <div class="equipo">
+            <h2>Equipo de Desarrollo</h2>
+            <p>Encargados de crear y mantener aplicaciones.</p>
+            <div class="integrantes">
+              <div class="persona">
+                <img src="./img/equipo1.webp" alt="">
+                <h3>Juan Pérez</h3>
+                <p>Frontend</p>
+              </div>
+              <div class="persona">
+                <img src="./img/equipo2.jpg" alt="">
+                <h3>Carlos Ruiz</h3>
+                <p>Backend</p>
+              </div>
+            </div>
+          </div>
+          <div class="equipo">
+            <h2>Equipo de Investigación</h2>
+            <p>Exploran nuevas tecnologías.</p>
+            <div class="integrantes">
+              <div class="persona">
+                <img src="./img/Captura de pantalla 2026-04-09 192651.png" alt="">
+                <h3>Ana Gómez</h3>
+                <p>Investigadora</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="eventos">
+        <h1>Eventos</h1>
+        <!-- EVENTOS PRÓXIMOS -->
+        <h2>Próximos eventos</h2>
+        <div class="contenedor-cards">
+          <div class="card-evento">
+            <h3>Seminario de Investigación</h3>
+            <img src="./img/seminario.webp" alt="">
+            <p class="fecha">📅 15 de mayo de 2026</p>
+            <p class="lugar">📍 Universidad de la Amazonia</p>
+            <p class="descripcion">
+              Espacio académico para socializar avances investigativos del semillero.
+            </p>
+          </div>
+          <div class="card-evento">
+            <h3>Taller de Metodología</h3>
+            <img src="./img/tallerVirtual.avif" alt="">
+            <p class="fecha">📅 20 de junio de 2026</p>
+            <p class="lugar">📍 Aula Virtual</p>
+            <p class="descripcion">
+              Capacitación en diseño de proyectos de investigación.
+            </p>
+          </div>
+        </div>
+        <!-- EVENTOS PASADOS -->
+        <h2>Eventos pasados</h2>
+        <div class="contenedor-cards pasados">
+          <div class="card-evento">
+            <h3>Congreso Regional</h3>
+            <img src="./img/congreso-tic.jpg" alt="">
+            <p class="fecha">📅 Marzo 2025</p>
+            <p class="lugar">📍 Florencia, Caquetá</p>
+            <p class="descripcion">
+              Participación del semillero en evento académico regional.
+            </p>
+          </div>
+        </div>
+        <section id="resultados">
+          <h2>Resultados de Investigación</h2>
+          <div class="contenedor-cards">
+            <!-- PROYECTO 1 -->
+            <div class="card-resultado">
+              <h3>Sistema de Gestión Académica</h3>
+              <p class="tipo">📌 Proyecto desarrollado</p>
+              <img src="./img/GestionAcademica.jpg" alt="">
+              <p class="descripcion">
+                Desarrollo de una plataforma web para optimizar la gestión académica en instituciones educativas.
+              </p>
+              <p class="resultado">
+                ✅ Implementación funcional con mejora del 40% en procesos administrativos.
+              </p>
+            </div>
+            <!-- PROYECTO 2 -->
+            <div class="card-resultado">
+              <h3>Aplicación de Análisis de Datos</h3>
+              <p class="tipo">📌 Resultado obtenido</p>
+              <img src="./img/AnalisisDatos.jpg" alt="">
+              <p class="descripcion">
+                Herramienta para análisis de grandes volúmenes de datos en investigaciones académicas.
+              </p>
+              <p class="resultado">
+                ✅ Generación de reportes automatizados y visualización de datos en tiempo real.
+              </p>
+            </div>
+            <!-- PROYECTO 3 -->
+            <div class="card-resultado">
+              <h3>Plataforma de Aprendizaje Virtual</h3>
+              <p class="tipo">📌 Proyecto desarrollado</p>
+              <img src="./img/AprendizajeVirtual.jpg" alt="">
+              <p class="descripcion">
+                Sistema LMS para fortalecer procesos educativos en modalidad virtual.
+              </p>
+              <p class="resultado">
+                ✅ Incremento en la participación estudiantil y acceso a contenidos digitales.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section id="convocatorias">
+          <h2>Convocatorias</h2>
+          <div class="contenedor-convocatorias">
+            <div class="convocatoria">
+              <h3>Convocatoria 2026 - Semillero SIDSTE</h3>
+              <p>Abierta para estudiantes interesados en investigación en sistemas.</p>
+              <span class="fecha">Cierre: 30 de abril de 2026</span>
+              <button>Ver más</button>
+            </div>
+            <div class="convocatoria">
+              <h3>Participación en Evento Tecnológico</h3>
+              <p>Inscripciones abiertas para representar el semillero.</p>
+              <span class="fecha">Cierre: 15 de mayo de 2026</span>
+              <button>Ver más</button>
+            </div>
+          </div>
+        </section>
+      </section>
+      <section id="galeria">
+        <h2>Galería de Imágenes</h2>
+        <div class="contenedor-galeria">
+          <a href="./img/galeria1.jpg" data-lightbox="galeria">
+            <img src="./img/galeria1.jpg" alt="Imagen 1">
+          </a>
+
+          <a href="./img/galeria2.jpg" data-lightbox="galeria">
+            <img src="./img/galeria2.jpg" alt="Imagen 2">
+          </a>
+
+          <a href="./img/galeria3.jpg" data-lightbox="galeria">
+            <img src="./img/galeria3.jpg" alt="Imagen 3">
+          </a>
+
+          <a href="./img/galeria4.2.jpg" data-lightbox="galeria">
+            <img src="./img/galeria4.2.jpg" alt="Imagen 4">
+          </a>
+
+          <a href="./img/galeria5.2.jpg" data-lightbox="galeria">
+            <img src="./img/galeria5.2.jpg" alt="Imagen 5">
+          </a>
+
+          <a href="./img/galeria6.jpg" data-lightbox="galeria">
+            <img src="./img/galeria6.jpg" alt="Imagen 6">
+          </a>
+      </section>
+      <section id="inf-semillero" class="seccion-ocultable">
+        <h1 class="animate__animated animate__fadeInDown">Sobre el semillero</h1>
+        <h2>¿Qué es el semillero?</h2>
+        <p class="animate__animated animate__fadeIn animate__delay-1s">El semillero de investigación es un espacio
+          académico del programa de Ingeniería de Sistemas de la Universidad
+          de la Amazonia que promueve la formación investigativa en estudiantes mediante el desarrollo de proyectos
+          tecnológicos, científicos e innovadores.</p>
+        <h2>¿Que hacemos?</h2>
+        <ul class="animate__animated animate__fadeInLeft animate__slower animate__delay-1s">
+          <li>Desarrolla proyectos de software y soluciones tecnológicas</li>
+          <li>Fomenta la investigación en áreas actuales (IA, web, datos, etc.)</li>
+          <li>Participa en eventos académicos y científicos</li>
+          <li>Apoya la creación de artículos y trabajos de grado</li>
+          <li>Promueve el trabajo en equipo</li>
+        </ul>
+        <h2>Reseña Histórica</h2>
+        <img src="./img/ReseñaHistorica.jpg" alt="">
+        <p class="animate__animated animate__fadeIn animate__delay-1s">El semillero SIDSTE surge como una estrategia del
+          programa de Ingeniería de Sistemas de la Universidad de la
+          Amazonia para incentivar la investigación formativa en los estudiantes. Desde su creación, ha promovido el
+          desarrollo de proyectos tecnológicos enfocados en el uso de herramientas digitales, contribuyendo al
+          crecimiento
+          académico y profesional de sus integrantes.</p>
+        <img src="./img/mision_y_vision.webp" alt="">
+        <h2 class="myv">Misión</h2>
+        <p class="animate__animated animate__fadeIn animate__delay-1s">Formar estudiantes con pensamiento crítico e
+          investigativo, capaces de desarrollar soluciones tecnológicas
+          innovadoras que impacten positivamente la sociedad.</p>
+        <h2 class="myv">Visión</h2>
+        <p class="animate__animated animate__fadeIn animate__delay-1s">Ser un semillero líder en investigación
+          tecnológica
+          en la región amazónica, reconocido por su aporte en
+          innovación, desarrollo de software y generación de conocimiento.</p>
+        <h2>Objetivos</h2>
+        <ul class="animate__animated animate__fadeInLeft animate__delay-2s animate__slower">
+          <li>Fomentar la cultura investigativa en los estudiantes</li>
+          <li>Desarrollar proyectos tecnológicos innovadores</li>
+          <li>Promover la participación en eventos académicos</li>
+          <li>Fortalecer habilidades en desarrollo de software</li>
+          <li>Generar impacto en la región</li>
+        </ul>
+        <h2>Lineas de Investigación</h2>
+        <ul class="animate__animated animate__fadeInLeft animate__delay-3s animate__slower">
+          <li>Desarrollo de Software</li>
+          <li>Inteligencia Artificial</li>
+          <li>Ciencia de Datos</li>
+          <li>Ingeniería Web</li>
+          <li>Tecnologías Emergentes</li>
+          <li>Sistemas de Información</li>
+        </ul>
+      </section>
+      <section id="inf-repositorio" class="seccion-ocultable">
+        <h1 class="animate__animated animate__fadeInDown">Repositorio</h1>
+        <h2>Productos Académicos</h2>
+        <div class="filtros">
+          <button data-categoria="todos" class="activo">Todos</button>
+          <button data-categoria="libros">Libros</button>
+          <button data-categoria="articulos">Artículos</button>
+          <button data-categoria="ponencias">Ponencias</button>
+        </div>
+        <div class="contenedor-productos">
+          <!-- Libro -->
+          <div class="producto" data-categoria="libros">
+            <img src="./img/libro.png" alt="">
+            <h3>Título del Libro</h3>
+            <p>Introducción a la Ingeniería de Sistemas
+              en el Siglo XXI</p>
+            <p><strong>Autor(es):</strong>Dr. Alejandro Salado, Adolfo Sánchez Domínguez, et.al</p>
+            <p><strong>Año:</strong> 2024</p>
+            <a href="./PDF/Cuaderno Ingenieria de Sistemas_ES.pdf" download class="boton-descarga">Descargar PDF</a>
+          </div>
+          <!-- Artículo -->
+          <div class="producto" data-categoria="articulos">
+            <img src="./img/articulo.webp" alt="">
+            <h3>Título del Artículo</h3>
+            <p>LAS CIENCIAS BÁSICAS EN INGENIERÍA DE
+              SISTEMAS</p>
+            <p><strong>Autor(es):</strong> Eucario Parra Castrillón</p>
+            <p><strong>Año:</strong> 2010</p>
+            <a href="./PDF/Articulo.pdf" class="boton-descarga">Descargar Artículo</a>
+          </div>
+          <!-- Ponencia -->
+          <div class="producto" data-categoria="ponencias">
+            <img src="./img/ponencia.jpg" alt="">
+            <h3>Título de la Ponencia</h3>
+            <p>Introducción a la Inteligencia
+              Artificial
+            </p>
+            <p><strong>Autor(es):</strong> Universidad Nebrija</p>
+            <p><strong>Año:</strong>sf</p>
+            <a href="./PDF/introduccion_IA Ponencia.pdf" download class="boton-descarga">Descargar Ponencia</a>
+          </div>
+        </div>
+      </section>
+      <section id="inf-contacto" class="seccion-ocultable">
+        <h1 class="animate__animated animate__fadeInDown">Contacto</h1>
+        <div class="contacto-contenedor">
+          <!-- Formulario de contacto -->
+          <div class="formulario-contacto">
+            <h2>Envíanos un mensaje</h2>
+            <form action="#" method="post">
+              <label for="nombre">Nombre:</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+              <label for="correo">Correo:</label>
+              <input type="email" id="correo" name="correo" placeholder="Tu correo" required>
+              <label for="mensaje">Mensaje:</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje..." required></textarea>
+              <button type="submit">Enviar</button>
+            </form>
+          </div>
+          <!-- Información del semillero -->
+          <div class="info-contacto">
+            <h2>Información del Semillero</h2>
+            <p><strong>Correo institucional:</strong> semillero@universidadamazonia.edu.co</p>
+            <p><strong>Ubicación:</strong> Universidad de la Amazonia, Florencia, Caquetá, Colombia</p>
+            <p><strong>Redes sociales:</strong></p>
+            <ul class="redes-sociales">
+              <img id="facebook" src="./img/Facebook.avif" alt="">
+              <li><a href="#" target="_blank">Facebook</a></li>
+              <img src="./img/Instagram.png" alt="">
+              <li><a href="#" target="_blank">Instagram</a></li>
+              <img src="./img/linkedin.webp" alt="">
+              <li><a href="#" target="_blank">LinkedIn</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-contenido">
+      <div class="footer-seccion">
+        <h3>Semillero SIDSTE</h3>
+        <p>Investigación en Ingeniería de Sistemas e Innovación Tecnológica.</p>
+      </div>
+      <div class="footer-seccion">
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="#inf-inicio">Inicio</a></li>
+          <li><a href="#inf-repositorio">Productos</a></li>
+          <li><a href="#inf-contacto">Contacto</a></li>
+          <li><a href="#galeria">Galería</a></li>
+        </ul>
+      </div>
+      <div class="footer-seccion">
+        <h3>Contacto</h3>
+        <p>Email: contacto@sidste.com</p>
+        <p>Tel: +57 300 000 0000</p>
+      </div>
+      <div class="footer-seccion">
+        <h3>Síguenos</h3>
+        <p>
+          <a href="#">Facebook</a> |
+          <a href="#">Instagram</a> |
+          <a href="#">LinkedIn</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SIDSTE - Todos los derechos reservados</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox.min.js"></script>
+</body>
+
+</html>
